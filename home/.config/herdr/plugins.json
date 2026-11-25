@@ -5,8 +5,8 @@
     "version": "1.3.1",
     "min_herdr_version": "0.7.5",
     "description": "Full-height nvim sidebar with agent annotations: toggle with one key, comment code, send to any agent.",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github/chmarax.herdr-nvim-178624809c23/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github/chmarax.herdr-nvim-178624809c23",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout",
     "enabled": true,
     "platforms": [
       "macos",
@@ -133,9 +133,9 @@
       "kind": "github",
       "owner": "ChmaraX",
       "repo": "herdr-nvim",
-      "resolved_commit": "11ae164804b3094c0846f2c6d52a9ac5344fe623",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github/chmarax.herdr-nvim-178624809c23",
-      "installed_unix_ms": 1794293678908
+      "resolved_commit": "2905408e1985db1a319b466ba9873f40e29f5e7a",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout",
+      "installed_unix_ms": 1795506212695
     }
   },
   {
@@ -231,11 +231,11 @@
   {
     "plugin_id": "herdr.auto-title",
     "name": "Auto Title",
-    "version": "0.21.0",
+    "version": "0.24.0",
     "min_herdr_version": "0.8.2",
     "description": "Automatically generates contextual tab titles",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github/herdr.auto-title-4b7d61f48ce8/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github/herdr.auto-title-4b7d61f48ce8",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -302,179 +302,10 @@
       "kind": "github",
       "owner": "kryptamine",
       "repo": "herdr-auto-title",
-      "resolved_commit": "e78dfca55a2b5aab006e10d34f722220a2222779",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github/herdr.auto-title-4b7d61f48ce8",
-      "installed_unix_ms": 1794293684066
-    }
-  },
-  {
-    "plugin_id": "herdr.collie",
-    "name": "Collie",
-    "version": "1.28.0",
-    "min_herdr_version": "0.7.0",
-    "description": "Mobile web UI to monitor and reply to your agent herd, served over Tailscale",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github/herdr.collie-1edf0e1e987e/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github/herdr.collie-1edf0e1e987e",
-    "enabled": true,
-    "platforms": [
-      "linux",
-      "macos"
-    ],
-    "build": [
-      {
-        "platforms": [
-          "linux",
-          "macos"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "build"
-        ]
-      }
-    ],
-    "actions": [
-      {
-        "id": "push-keys",
-        "title": "Generate push keys",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "push-keys"
-        ]
-      },
-      {
-        "id": "push-test",
-        "title": "Send a test notification",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "push-test"
-        ]
-      },
-      {
-        "id": "restart",
-        "title": "Restart Collie",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "restart"
-        ]
-      },
-      {
-        "id": "start",
-        "title": "Start Collie",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "start"
-        ]
-      },
-      {
-        "id": "status",
-        "title": "Collie status",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "status"
-        ]
-      },
-      {
-        "id": "stop",
-        "title": "Stop Collie",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "stop"
-        ]
-      },
-      {
-        "id": "uninstall",
-        "title": "Uninstall Collie (remove service)",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "uninstall"
-        ]
-      },
-      {
-        "id": "update",
-        "title": "Update plugin",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "update"
-        ]
-      },
-      {
-        "id": "update-major",
-        "title": "Update across a major version",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "update",
-          "--major"
-        ]
-      },
-      {
-        "id": "url",
-        "title": "Show Collie URL",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "url"
-        ]
-      },
-      {
-        "id": "version",
-        "title": "Show version",
-        "contexts": [
-          "workspace"
-        ],
-        "command": [
-          "bash",
-          "scripts/collie-ctl.sh",
-          "version"
-        ]
-      }
-    ],
-    "source": {
-      "kind": "github",
-      "owner": "AltanS",
-      "repo": "collie",
-      "resolved_commit": "01e36f45402f3b3d659742f6925d9b06d2e482c6",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github/herdr.collie-1edf0e1e987e",
-      "installed_unix_ms": 1794293713442
+      "requested_ref": "stable",
+      "resolved_commit": "3ace557562437b826ae27f70951d1d7fc1ca7c6a",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout",
+      "installed_unix_ms": 1795506493029
     }
   },
   {
@@ -536,8 +367,8 @@
     "version": "0.2.0",
     "min_herdr_version": "0.7.0",
     "description": "tmux-resurrect for herdr: snapshot the whole herd (workspaces, tabs, panes, cwd, running programs, agents) and bring it back after a crash or reboot.",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github/ntindle.herdr-resurrect-6e4571261caf/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github/ntindle.herdr-resurrect-6e4571261caf",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/ntindle.herdr-resurrect-6e4571261caf/3263250-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/ntindle.herdr-resurrect-6e4571261caf/3263250-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -725,9 +556,9 @@
       "kind": "github",
       "owner": "ntindle",
       "repo": "herdr-resurrect",
-      "resolved_commit": "109a9376549e29646c77fdfb7ed8ba456a9d6617",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github/ntindle.herdr-resurrect-6e4571261caf",
-      "installed_unix_ms": 1791937114114
+      "resolved_commit": "dab5bed632ccb28b480ae1bd601b4f60a41f66f1",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/ntindle.herdr-resurrect-6e4571261caf/3263250-0/checkout",
+      "installed_unix_ms": 1795506224635
     }
   },
   {

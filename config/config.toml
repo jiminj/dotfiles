@@ -33,6 +33,8 @@ yazi = "latest"
 glow = "latest"
 uv = "latest"
 
+herdr ="latest"
+
 # Runtimes for Neovim's Mason packages: node for the JS-based language servers
 # (bash, json, yaml, typescript), go for gopls/delve/goimports and friends.
 # The Python ones (basedpyright, black, debugpy) use apt:python3-venv below.
