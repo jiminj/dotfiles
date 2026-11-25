@@ -39,6 +39,7 @@ herdr ="latest"
 # (bash, json, yaml, typescript), go for gopls/delve/goimports and friends.
 # The Python ones (basedpyright, black, debugpy) use apt:python3-venv below.
 node = "lts"
+bun = "latest"
 go = "latest"
 
 # Secrets: fnox keeps API keys age-encrypted in ~/.config/fnox/config.toml;
