@@ -308,6 +308,12 @@
       "variants": []
     },
     {
+      "path": "home/.zshrc.work",
+      "autosave": true,
+      "encrypt": true,
+      "variants": []
+    },
+    {
       "path": "home/Brewfile",
       "autosave": true,
       "encrypt": false,
@@ -389,6 +395,7 @@
     "home/.vim/ctags.exe": 436,
     "home/.wezterm.lua": 436,
     "home/.zshrc": 436,
+    "home/.zshrc.work": 384,
     "home/Brewfile": 436,
     "home/local": 509,
     "home/local/bin": 509,
