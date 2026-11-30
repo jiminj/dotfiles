@@ -338,6 +338,8 @@
     "config/scripts/install-font.sh": 436,
     "config/scripts/retire-yadm.sh": 509,
     "config/scripts/setup.sh": 436,
+    "config/zshrc": 509,
+    "config/zshrc/.zshrc.work": 384,
     "home/.app-pref": 509,
     "home/.app-pref/iterm2": 509,
     "home/.app-pref/iterm2/com.googlecode.iterm2.plist": 436,
