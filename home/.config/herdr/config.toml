@@ -41,6 +41,7 @@ next_tab = ["prefix+n"]
 previous_tab = ["prefix+p"]
 navigate_workspace_up= ["up", "k"]
 navigate_workspace_down = ["down", "j"]
+
 detach = "prefix+d"
 next_workspace = ["prefix+shift+n"]
 previous_workspace = ["prefix+shift+p"]
@@ -73,3 +74,6 @@ key = "prefix+ctrl+p"
 type = "plugin_action"
 command = "ray.plugin-manager.open"
 description = "open plugin manager"
+
+[experimental]
+kitty_graphics = true

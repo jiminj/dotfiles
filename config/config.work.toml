@@ -30,3 +30,6 @@ run = "sh ~/.config/dotfiles/work.sh globalprotect"
 [tasks."work:ddb"]
 description = "Install DriveDebugger (ddb); needs credentials in ~/.netrc"
 run = "sh ~/.config/dotfiles/work.sh ddb"
+
+[dotfiles]
+"~/.zshrc.local" = { source = "~/.zshrc.work", mode = "track", encrypt = true }

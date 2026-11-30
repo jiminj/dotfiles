@@ -53,6 +53,7 @@ bitwarden = "2026.10.1"
 # AI coding agents: prebuilt binaries, no Node.js needed
 claude = "latest"
 codex = "latest"
+"npm:mcp-hub" = "latest"
 
 # Build toolchain (clang/llvm come from apt below)
 bazel = "8"
@@ -71,6 +72,7 @@ age.key_file = "~/.config/fnox/age.txt"
 # The dotfiles repo is public: nothing is pushed or pulled until you run
 # `mise dot sync` / `mise dot pull` yourself.
 history.sync = "manual"
+minimum_release_age_excludes = ["claude", "codex"]
 
 # Public key only; the private half is ~/.config/fnox/age.txt (from Bitwarden).
 [history.encryption]
@@ -355,6 +357,5 @@ run = "true"
 "~/.vim/vimrc" = { mode = "track", variants = [{ os = "linux", profile = "work" }, { default = true }] }
 "~/.wezterm.lua" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
-"~/.zshrc-local" = { mode = "track", encrypt = true, variants = [{ os = "linux", profile = "work" }] }
 "~/Brewfile" = { mode = "track" }
 "~/local/bin/get-ip.sh" = { mode = "track" }

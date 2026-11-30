@@ -139,6 +139,296 @@
     }
   },
   {
+    "plugin_id": "devswha.ovis",
+    "name": "Ovis",
+    "version": "0.5.9",
+    "min_herdr_version": "0.9.0",
+    "description": "Ovis, the browser and phone client for herdr: chat and live terminal for every agent pane, remote PCs over SSH, web push alerts",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout",
+    "enabled": true,
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "build": [
+      {
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/preflight.sh"
+        ]
+      },
+      {
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-NonInteractive",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/preflight.ps1"
+        ]
+      },
+      {
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "install"
+        ]
+      },
+      {
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "bun",
+          "scripts/plugin-launch.ts",
+          "install"
+        ]
+      }
+    ],
+    "startup": [
+      {
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "start"
+        ]
+      },
+      {
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/plugin.ps1",
+          "start"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "phone",
+        "title": "Phone setup",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "herdr",
+          "plugin",
+          "pane",
+          "open",
+          "--plugin",
+          "devswha.ovis",
+          "--entrypoint",
+          "phone",
+          "--placement",
+          "zoomed",
+          "--focus"
+        ]
+      },
+      {
+        "id": "phone-windows",
+        "title": "Phone setup",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "herdr",
+          "plugin",
+          "pane",
+          "open",
+          "--plugin",
+          "devswha.ovis",
+          "--entrypoint",
+          "phone-windows",
+          "--placement",
+          "zoomed",
+          "--focus"
+        ]
+      },
+      {
+        "id": "start",
+        "title": "Start Ovis",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "start"
+        ]
+      },
+      {
+        "id": "start-windows",
+        "title": "Start Ovis",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/plugin.ps1",
+          "start"
+        ]
+      },
+      {
+        "id": "status",
+        "title": "Ovis status",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "status"
+        ]
+      },
+      {
+        "id": "status-windows",
+        "title": "Ovis status",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/plugin.ps1",
+          "status"
+        ]
+      },
+      {
+        "id": "stop",
+        "title": "Stop Ovis",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "stop"
+        ]
+      },
+      {
+        "id": "stop-windows",
+        "title": "Stop Ovis",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/plugin.ps1",
+          "stop"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "phone",
+        "title": "Phone setup",
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "placement": "zoomed",
+        "command": [
+          "sh",
+          "scripts/with-bun.sh",
+          "scripts/plugin-launch.ts",
+          "phone-setup"
+        ]
+      },
+      {
+        "id": "phone-windows",
+        "title": "Phone setup",
+        "platforms": [
+          "windows"
+        ],
+        "placement": "zoomed",
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "scripts/plugin.ps1",
+          "phone-setup"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "devswha",
+      "repo": "ovis",
+      "resolved_commit": "e647ed988dae948b998d1ee5928b63f029e086bf",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout",
+      "installed_unix_ms": 1795571758039
+    }
+  },
+  {
     "plugin_id": "herdr-navigator",
     "name": "Herdr Navigator",
     "version": "0.3.6",
