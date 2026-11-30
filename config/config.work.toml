@@ -33,4 +33,4 @@ run = "sh ~/.config/dotfiles/work.sh ddb"
 
 [dotfiles]
 "~/.zshrc.work" = { mode = "track", encrypt = true }
-"~/.zshrc.local" = { source = "zshrc/.zshrc.work", mode = "symlink" }
+"~/.zshrc.local" = { source = "~/.zshrc.work", mode = "symlink" }
