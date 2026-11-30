@@ -157,7 +157,7 @@ if [[ $OSTYPE == darwin* ]]; then
 fi
 
 # Work-only settings (work profile; encrypted in the dotfiles repository)
-[ -f ~/.zshrc.local] && source ~/.zshrc.local
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
 export PATH=$HOME/.local/bin:$PATH
 export PATH=$HOME/.cargo/bin:$PATH
 export PATH=$HOME/go/bin:$PATH
