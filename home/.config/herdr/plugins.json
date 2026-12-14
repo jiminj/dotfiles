@@ -2,11 +2,11 @@
   {
     "plugin_id": "chmarax.herdr-nvim",
     "name": "herdr-nvim",
-    "version": "1.3.1",
+    "version": "1.4.0",
     "min_herdr_version": "0.7.5",
     "description": "Full-height nvim sidebar with agent annotations: toggle with one key, comment code, send to any agent.",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/1997954-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/1997954-0/checkout",
     "enabled": true,
     "platforms": [
       "macos",
@@ -133,19 +133,19 @@
       "kind": "github",
       "owner": "ChmaraX",
       "repo": "herdr-nvim",
-      "resolved_commit": "2905408e1985db1a319b466ba9873f40e29f5e7a",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/3262735-0/checkout",
-      "installed_unix_ms": 1795506212695
+      "resolved_commit": "7c6af25a9344cd01c7e20f6ff0305fc7753ade6b",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/chmarax.herdr-nvim-178624809c23/1997954-0/checkout",
+      "installed_unix_ms": 1796825016403
     }
   },
   {
     "plugin_id": "devswha.ovis",
     "name": "Ovis",
-    "version": "0.5.9",
+    "version": "0.5.16",
     "min_herdr_version": "0.9.0",
     "description": "Ovis, the browser and phone client for herdr: chat and live terminal for every agent pane, remote PCs over SSH, web push alerts",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/2028395-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/2028395-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -423,9 +423,76 @@
       "kind": "github",
       "owner": "devswha",
       "repo": "ovis",
-      "resolved_commit": "e647ed988dae948b998d1ee5928b63f029e086bf",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/506168-0/checkout",
-      "installed_unix_ms": 1795571758039
+      "resolved_commit": "bf5b892b4701d80879eadbd016ec910f60782e8b",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/devswha.ovis-aa47ee43150f/2028395-0/checkout",
+      "installed_unix_ms": 1796825734346
+    }
+  },
+  {
+    "plugin_id": "drovr",
+    "name": "drovr",
+    "version": "0.4.8",
+    "min_herdr_version": "0.7.4",
+    "description": "Drive your herd: move the focused tab or pane, live agents included, anywhere with an fzf picker.",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/drovr-4bf708966830/2053615-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/drovr-4bf708966830/2053615-0/checkout",
+    "enabled": true,
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "actions": [
+      {
+        "id": "move-pane",
+        "title": "Move pane to tab…",
+        "contexts": [
+          "pane"
+        ],
+        "command": [
+          "node",
+          "--import",
+          "./compile-cache.js",
+          "open-picker.ts",
+          "pane"
+        ]
+      },
+      {
+        "id": "move-tab",
+        "title": "Move tab to workspace…",
+        "contexts": [
+          "tab"
+        ],
+        "command": [
+          "node",
+          "--import",
+          "./compile-cache.js",
+          "open-picker.ts",
+          "tab"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "picker",
+        "title": "drovr",
+        "placement": "popup",
+        "width": 64,
+        "height": 28,
+        "command": [
+          "node",
+          "--import",
+          "./compile-cache.js",
+          "pick-and-move.ts"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "AVGVSTVS96",
+      "repo": "herdr-drovr",
+      "resolved_commit": "03f38edba501f63d3f7044fc99cf3ae55438401e",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/drovr-4bf708966830/2053615-0/checkout",
+      "installed_unix_ms": 1796826577720
     }
   },
   {
@@ -521,11 +588,11 @@
   {
     "plugin_id": "herdr.auto-title",
     "name": "Auto Title",
-    "version": "0.24.0",
+    "version": "0.26.1",
     "min_herdr_version": "0.8.2",
     "description": "Automatically generates contextual tab titles",
-    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/1958442-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/1958442-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -593,9 +660,9 @@
       "owner": "kryptamine",
       "repo": "herdr-auto-title",
       "requested_ref": "stable",
-      "resolved_commit": "3ace557562437b826ae27f70951d1d7fc1ca7c6a",
-      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/3272288-0/checkout",
-      "installed_unix_ms": 1795506493029
+      "resolved_commit": "32bd1b8c571b97e73287eb3c341823cfc6a826df",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/1958442-0/checkout",
+      "installed_unix_ms": 1796824143528
     }
   },
   {
@@ -849,6 +916,123 @@
       "resolved_commit": "dab5bed632ccb28b480ae1bd601b4f60a41f66f1",
       "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/ntindle.herdr-resurrect-6e4571261caf/3263250-0/checkout",
       "installed_unix_ms": 1795506224635
+    }
+  },
+  {
+    "plugin_id": "persiyanov.reviewr",
+    "name": "reviewr",
+    "version": "0.52.2",
+    "min_herdr_version": "0.9.3",
+    "description": "Review agent-written diffs beside the chat and add line comments to the agent input.",
+    "manifest_path": "/home/jiminj/.config/herdr/plugins/github-installations/persiyanov.reviewr-e87b654a74f8/2006968-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/jiminj/.config/herdr/plugins/github-installations/persiyanov.reviewr-e87b654a74f8/2006968-0/checkout",
+    "enabled": true,
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "build": [
+      {
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "command": [
+          "bash",
+          "herdr/install.sh"
+        ]
+      },
+      {
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "herdr/install.ps1"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "close",
+        "title": "reviewr: close pane",
+        "contexts": [
+          "pane",
+          "workspace"
+        ],
+        "command": [
+          "bin/herdr-reviewr",
+          "--action",
+          "close"
+        ]
+      },
+      {
+        "id": "open",
+        "title": "reviewr: open pane",
+        "contexts": [
+          "pane",
+          "workspace"
+        ],
+        "command": [
+          "bin/herdr-reviewr",
+          "--action",
+          "open"
+        ]
+      },
+      {
+        "id": "toggle",
+        "title": "reviewr: toggle pane",
+        "contexts": [
+          "pane",
+          "workspace"
+        ],
+        "command": [
+          "bin/herdr-reviewr",
+          "--action",
+          "toggle"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "on": "worktree.created",
+        "command": [
+          "bin/herdr-reviewr",
+          "--action",
+          "auto-open"
+        ]
+      },
+      {
+        "on": "worktree.opened",
+        "command": [
+          "bin/herdr-reviewr",
+          "--action",
+          "auto-open"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "pane",
+        "title": "reviewr",
+        "placement": "split",
+        "command": [
+          "bin/herdr-reviewr"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "persiyanov",
+      "repo": "herdr-reviewr",
+      "resolved_commit": "bb71050caa5d3a0b1a414527783eb7a772447f9f",
+      "managed_path": "/home/jiminj/.config/herdr/plugins/github-installations/persiyanov.reviewr-e87b654a74f8/2006968-0/checkout",
+      "installed_unix_ms": 1796825170015
     }
   },
   {

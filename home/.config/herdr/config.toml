@@ -3,17 +3,25 @@ onboarding = false
 [theme]
 name = "tokyo-night"
 auto_switch = false
-custom.selection_bg = "blue"
+
+[theme.custom]
+panel_bg = "#24283b"
+sidebar_bg = "#1f2335"
+active_row_bg = "#3d59a1"
+selection_bg = "#41496b"
+text = "#c0caf5"
+accent = "#7aa2f7"
 
 [advanced]
 scrollback_limit_bytes = 100000000
 
 [ui]
 prompt_new_tab_name = false
+accent = "red"
 
 pane_gaps = false
 pane_outer_borders = false
-pane_borders = true
+pane_borders = "auto"
 
 status_indicators = "symbols"
 show_agent_labels_on_pane_borders = true
@@ -30,8 +38,15 @@ toast.delivery = "herdr"
 
 sidebar.spaces.rows = [
   ["state_icon", "workspace"],
+  [{ token = "$topic", bold = true, dim = false }],
   ["branch", "git_status"],
+
 ]
+sidebar.agents.rows = [
+  ["state_icon", "machine", "workspace", "terminal_title_stripped"],
+  [{ token = "agent", fg = "#89b4fa"} ],
+]
+
 
 [keys]
 # Tmux-style split window overrides
@@ -74,6 +89,29 @@ key = "prefix+ctrl+p"
 type = "plugin_action"
 command = "ray.plugin-manager.open"
 description = "open plugin manager"
+
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "herdr-navigator.open"
+description = "jump to anything"
+
+[[keys.command]]
+key = "prefix+ctrl+r"
+type = "plugin_action"
+command = "persiyanov.reviewr.toggle"
+
+[[keys.command]]
+key = "prefix+M"
+type = "plugin_action"
+command = "drovr.move-tab"
+description = "move tab to workspace"
+
+[[keys.command]]
+key = "prefix+m"
+type = "plugin_action"
+command = "drovr.move-pane"
+description = "move pane to tab"
 
 [experimental]
 kitty_graphics = true

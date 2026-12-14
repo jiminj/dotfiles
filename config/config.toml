@@ -33,7 +33,7 @@ yazi = "latest"
 glow = "latest"
 uv = "latest"
 
-herdr ="latest"
+herdr = "latest"
 
 # Runtimes for Neovim's Mason packages: node for the JS-based language servers
 # (bash, json, yaml, typescript), go for gopls/delve/goimports and friends.
@@ -54,6 +54,8 @@ bitwarden = "2026.10.1"
 claude = "latest"
 codex = "latest"
 "npm:mcp-hub" = "latest"
+"npm:@mermaid-js/mermaid-cli" = { version = "latest", trust_policy_excludes = ["chromium-bidi@157.0.8090-0"] }
+
 
 # Build toolchain (clang/llvm come from apt below)
 bazel = "8"
@@ -73,6 +75,7 @@ age.key_file = "~/.config/fnox/age.txt"
 # `mise dot sync` / `mise dot pull` yourself.
 history.sync = "manual"
 minimum_release_age_excludes = ["claude", "codex"]
+experimental = true
 
 # Public key only; the private half is ~/.config/fnox/age.txt (from Bitwarden).
 [history.encryption]
