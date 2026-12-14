@@ -326,10 +326,10 @@ run = "true"
 "~/.config/bat/themes/Catppuccin Macchiato.tmTheme" = { mode = "track" }
 "~/.config/bat/themes/Catppuccin Mocha.tmTheme" = { mode = "track" }
 "~/.config/clangd/config.yaml" = { mode = "track" }
-"~/.config/dotfiles/work.sh" = { mode = "track", encrypt = true, variants = [{ profile = "work" }] }
 # git-crypt key of the Neovim config's work-only files; nvim:config unlocks
 # them only where this file exists, so only on work machines.
 "~/.config/dotfiles/nvim-git-crypt.key" = { mode = "track", encrypt = true, variants = [{ profile = "work" }] }
+"~/.config/dotfiles/work.sh" = { mode = "track", encrypt = true, variants = [{ profile = "work" }] }
 "~/.config/fnox/config.toml" = { mode = "track" }
 "~/.config/ghostty/config" = { mode = "track" }
 # Copilot login: one key for work machines, another for the rest. Deleting the
@@ -342,6 +342,7 @@ run = "true"
 "~/.config/kitty/nord.conf" = { mode = "track" }
 "~/.config/lazygit/config.yml" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
+"~/.config/mise/config.local.toml" = {}
 "~/.gitconfig" = { mode = "track" }
 "~/.gitconfig-local" = { mode = "track", encrypt = true, variants = [{ profile = "work" }] }
 "~/.gitconfig.submodules" = { mode = "track" }
