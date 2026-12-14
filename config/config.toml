@@ -342,9 +342,7 @@ run = "true"
 "~/.config/kitty/nord.conf" = { mode = "track" }
 "~/.config/lazygit/config.yml" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
-"~/.config/mise/config.local.toml" = {}
-"~/.config/mise/miserc.local.toml" = {}
-"~/.config/yazi/yazi.toml" = {}
+"~/.config/yazi/yazi.toml" = { mode = "track"}
 "~/.gitconfig" = { mode = "track" }
 "~/.gitconfig-local" = { mode = "track", encrypt = true, variants = [{ profile = "work" }] }
 "~/.gitconfig.submodules" = { mode = "track" }

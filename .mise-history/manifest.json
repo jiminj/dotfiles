@@ -181,6 +181,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/yazi/yazi.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.gitconfig",
       "autosave": true,
       "encrypt": false,
@@ -374,6 +380,7 @@
     "home/.config/kitty/kitty.conf": 436,
     "home/.config/kitty/nord.conf": 436,
     "home/.config/lazygit/config.yml": 436,
+    "home/.config/yazi": 509,
     "home/.gitconfig": 436,
     "home/.gitconfig.submodules": 436,
     "home/.gitignore_global": 436,
